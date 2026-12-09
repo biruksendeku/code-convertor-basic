@@ -1,0 +1,20 @@
+{
+  "name": "code-convertor-basic",
+  "version": "1.0.0",
+  "description": "To easily work with your desired code language and then convert into another language just by selecting options from a form.",
+  "homepage": "https://github.com/biruksendeku/code-convertor-basic#readme",
+  "bugs": {
+    "url": "https://github.com/biruksendeku/code-convertor-basic/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/biruksendeku/code-convertor-basic.git"
+  },
+  "license": "MIT",
+  "author": "DevYay",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
