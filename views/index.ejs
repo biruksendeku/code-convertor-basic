@@ -15,22 +15,31 @@
           <label>
             From
             <select name="sourceLanguage">
-              <option value="javascript">JavaScript</option>
-              <option value="python">Python</option>
+              <option value="javascript" <%= sourceLanguage === 'javascript' ? 'selected' : '' %>>JavaScript</option>
+              <option value="python" <%= sourceLanguage === 'python' ? 'selected' : '' %>>Python</option>
             </select>
           </label>
           <label>
             To
             <select name="targetLanguage">
-              <option value="python">Python</option>
-              <option value="javascript">JavaScript</option>
+              <option value="python" <%= targetLanguage === 'python' ? 'selected' : '' %>>Python</option>
+              <option value="javascript" <%= targetLanguage === 'javascript' ? 'selected' : '' %>>JavaScript</option>
             </select>
           </label>
         </div>
         <label for="code">Code</label>
-        <textarea id="code" name="code" rows="10" placeholder="Paste a small code snippet"></textarea>
+        <textarea id="code" name="code" rows="10" placeholder="Paste a small code snippet"><%= code %></textarea>
         <button type="submit">Convert code</button>
       </form>
+      <% if (error) { %>
+        <p class="error" role="alert"><%= error %></p>
+      <% } %>
+      <% if (result) { %>
+        <section class="result" aria-labelledby="result-heading">
+          <h2 id="result-heading">Converted code</h2>
+          <pre><code><%= result %></code></pre>
+        </section>
+      <% } %>
     </main>
   </body>
 </html>
