@@ -10,7 +10,7 @@ app.set('views', path.join(currentDirectory, 'views'));
 app.use(express.static(path.join(currentDirectory, 'public')));
 
 app.get('/', (request, response) => {
-  response.send('Code Converter');
+  response.render('index', { title: 'Code Converter' });
 });
 
 export default app;
