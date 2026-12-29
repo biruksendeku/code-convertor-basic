@@ -74,3 +74,7 @@ button {
   color: #f9fafb;
   white-space: pre-wrap;
 }
+
+.result button {
+  background: #374151;
+}

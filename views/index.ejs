@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><%= title %></title>
     <link rel="stylesheet" href="/styles.css">
+    <script src="/copy.js" defer></script>
   </head>
   <body>
     <main>
@@ -37,7 +38,9 @@
       <% if (result) { %>
         <section class="result" aria-labelledby="result-heading">
           <h2 id="result-heading">Converted code</h2>
-          <pre><code><%= result %></code></pre>
+          <pre><code id="converted-code"><%= result %></code></pre>
+          <button type="button" data-copy-output>Copy code</button>
+          <p role="status" aria-live="polite"></p>
         </section>
       <% } %>
     </main>
