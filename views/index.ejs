@@ -10,6 +10,27 @@
     <main>
       <h1><%= title %></h1>
       <p>Convert small code snippets between JavaScript and Python.</p>
+      <form action="/" method="post">
+        <div class="languages">
+          <label>
+            From
+            <select name="sourceLanguage">
+              <option value="javascript">JavaScript</option>
+              <option value="python">Python</option>
+            </select>
+          </label>
+          <label>
+            To
+            <select name="targetLanguage">
+              <option value="python">Python</option>
+              <option value="javascript">JavaScript</option>
+            </select>
+          </label>
+        </div>
+        <label for="code">Code</label>
+        <textarea id="code" name="code" rows="10" placeholder="Paste a small code snippet"></textarea>
+        <button type="submit">Convert code</button>
+      </form>
     </main>
   </body>
 </html>
